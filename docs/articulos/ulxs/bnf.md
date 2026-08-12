@@ -34,6 +34,10 @@ Especificación formal de lenguajes de programación, protocolos y formatos. Doc
 
 #### Gramática para oraciones simples en español
 
+<table>
+<tr>
+<td>
+
 ```bnf
 oracion ::= sn sv
 sn      ::= det n sadj?
@@ -47,6 +51,15 @@ v       ::= "duerme" | "analiza" | "construye"
 adj     ::= "rápido" | "complejo" | "preciso"
 adv     ::= "muy" | "bastante" | "poco"
 ```
+     
+</td>
+<td>
+
+![](https://github.com/user-attachments/assets/a7790e07-9877-4e51-8f34-b5c1b9d6d522)
+    
+</td>
+</tr>
+</table>
 
 #### Expresiones aritméticas
 

@@ -63,13 +63,27 @@ adv     ::= "muy" | "bastante" | "poco"
 
 #### Expresiones aritméticas
 
+<table>
+<tr>
+<td>
+
 ```bnf
 expression ::= term ( ( '+' | '-' ) term )*
 term       ::= factor ( ( '*' | '/' ) factor )*
 factor     ::= number | '(' expression ')'
 number     ::= digit+
-digit      ::= '0' | '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9'
+digit      ::= '0'|'1'|'2'|'3'|'4'|'5'|'6'|'7'|'8'|'9'
 ```
+
+</td>
+<td>
+
+![](https://github.com/user-attachments/assets/a7bcac47-b5f3-402c-b262-22df1e79248b)
+
+
+</td>
+</tr>
+</table>
 
 > ***2Think:***
 >
